@@ -198,3 +198,184 @@ SUCCESS: Second-Level NEWFAST für contrast_04_music_vs_all erfolgreich berechne
 =========================================================================
 ALLE SECOND-LEVEL NEWFAST ANALYSEN BEENDET: 19-Aug-2026 22:51:30
 =========================================================================
+=========================================================================
+START DER GRUPPENANALYSE NEWFAST (SECOND-LEVEL): 07-Dec-2026 15:54:30
+Input:  /hpc/workspace/2026-0458-MUSLOC/data/proc_elana/derivatives/spm_first_level_newfast
+Output: /hpc/workspace/2026-0458-MUSLOC/data/proc_elana/derivatives/spm_second_level_newfast
+=========================================================================
+
+===================================================
+Starte Second-Level (NEWFAST) für Kontrast 1: contrast_01_music_vs_scrambled
+===================================================
+Item factorial_design: No field(s) named
+gmsca
+glonorm
+Item con: No field(s) named
+deletecons
+
+
+------------------------------------------------------------------------
+07-Dec-2026 15:54:41 - Running job #1
+------------------------------------------------------------------------
+07-Dec-2026 15:54:41 - Running 'Factorial design specification'
+Mapping files                           :                        ...done
+Design configuration                    :                        ...done
+Saving SPM configuration                :               ...SPM.mat saved
+Completed                               :          15:54:48 - 07/12/2026
+07-Dec-2026 15:54:48 - Done    'Factorial design specification'
+07-Dec-2026 15:54:48 - Running 'Model estimation'
+
+SPM25: spm_spm                                     15:54:48 - 07/12/2026
+========================================================================
+Chunk   1/1                             :                  ...processing                       ...done
+Spatial non-sphericity (over scans)     :      ...estimating derivatives ...writing resels/voxel image                       ...done
+Saving SPM.mat                          :                     ...writing                       ...done
+Completed                               :          15:54:51 - 07/12/2026
+Done
+07-Dec-2026 15:54:51 - Done    'Model estimation'
+07-Dec-2026 15:54:51 - Running 'Contrast Manager'
+
+SPM25: spm_contrasts.m                             15:54:51 - 07/12/2026
+========================================================================
+Contrasts folder                        : ..ntrast_01_music_vs_scrambled
+	contrast image  1               :                   ...computing       ...written con_0001.nii
+	spm{T} image  1                 :                   ...computing      ...written <a href="matlab:[hReg,xSPM,SPM] = spm_results_ui('Setup',struct('swd','/mnt/beegfs/workspace/2026-0458-MUSLOC/data/proc_elana/derivatives/spm_second_level_newfast/contrast_01_music_vs_scrambled','Ic',1));TabDat = spm_list('List',xSPM,hReg);;">spmT_0001.nii</a>
+	Saving SPM.mat                  :                     ...writing              ...SPM.mat saved
+Completed                               :          15:54:51 - 07/12/2026
+07-Dec-2026 15:54:51 - Done    'Contrast Manager'
+07-Dec-2026 15:54:51 - Done
+
+SUCCESS: Second-Level NEWFAST für contrast_01_music_vs_scrambled erfolgreich berechnet.
+
+===================================================
+Starte Second-Level (NEWFAST) für Kontrast 2: contrast_02_music_vs_noise
+===================================================
+Item factorial_design: No field(s) named
+gmsca
+glonorm
+Item con: No field(s) named
+deletecons
+
+
+------------------------------------------------------------------------
+07-Dec-2026 15:54:53 - Running job #1
+------------------------------------------------------------------------
+07-Dec-2026 15:54:53 - Running 'Factorial design specification'
+Mapping files                           :                        ...done
+Design configuration                    :                        ...done
+Saving SPM configuration                :               ...SPM.mat saved
+Completed                               :          15:54:56 - 07/12/2026
+07-Dec-2026 15:54:56 - Done    'Factorial design specification'
+07-Dec-2026 15:54:57 - Running 'Model estimation'
+
+SPM25: spm_spm                                     15:54:57 - 07/12/2026
+========================================================================
+Chunk   1/1                             :                  ...processing                       ...done
+Spatial non-sphericity (over scans)     :      ...estimating derivatives ...writing resels/voxel image                       ...done
+Saving SPM.mat                          :                     ...writing                       ...done
+Completed                               :          15:54:59 - 07/12/2026
+Done
+07-Dec-2026 15:54:59 - Done    'Model estimation'
+07-Dec-2026 15:54:59 - Running 'Contrast Manager'
+
+SPM25: spm_contrasts.m                             15:54:59 - 07/12/2026
+========================================================================
+Contrasts folder                        :   ./contrast_02_music_vs_noise
+	contrast image  1               :                   ...computing       ...written con_0001.nii
+	spm{T} image  1                 :                   ...computing      ...written <a href="matlab:[hReg,xSPM,SPM] = spm_results_ui('Setup',struct('swd','/mnt/beegfs/workspace/2026-0458-MUSLOC/data/proc_elana/derivatives/spm_second_level_newfast/contrast_02_music_vs_noise','Ic',1));TabDat = spm_list('List',xSPM,hReg);;">spmT_0001.nii</a>
+	Saving SPM.mat                  :                     ...writing              ...SPM.mat saved
+Completed                               :          15:55:00 - 07/12/2026
+07-Dec-2026 15:55:00 - Done    'Contrast Manager'
+07-Dec-2026 15:55:00 - Done
+
+SUCCESS: Second-Level NEWFAST für contrast_02_music_vs_noise erfolgreich berechnet.
+
+===================================================
+Starte Second-Level (NEWFAST) für Kontrast 3: contrast_03_scrambled_vs_noise
+===================================================
+Item factorial_design: No field(s) named
+gmsca
+glonorm
+Item con: No field(s) named
+deletecons
+
+
+------------------------------------------------------------------------
+07-Dec-2026 15:55:01 - Running job #1
+------------------------------------------------------------------------
+07-Dec-2026 15:55:01 - Running 'Factorial design specification'
+Mapping files                           :                        ...done
+Design configuration                    :                        ...done
+Saving SPM configuration                :               ...SPM.mat saved
+Completed                               :          15:55:05 - 07/12/2026
+07-Dec-2026 15:55:05 - Done    'Factorial design specification'
+07-Dec-2026 15:55:05 - Running 'Model estimation'
+
+SPM25: spm_spm                                     15:55:05 - 07/12/2026
+========================================================================
+Chunk   1/1                             :                  ...processing                       ...done
+Spatial non-sphericity (over scans)     :      ...estimating derivatives ...writing resels/voxel image                       ...done
+Saving SPM.mat                          :                     ...writing                       ...done
+Completed                               :          15:55:08 - 07/12/2026
+Done
+07-Dec-2026 15:55:08 - Done    'Model estimation'
+07-Dec-2026 15:55:08 - Running 'Contrast Manager'
+
+SPM25: spm_contrasts.m                             15:55:08 - 07/12/2026
+========================================================================
+Contrasts folder                        : ..ntrast_03_scrambled_vs_noise
+	contrast image  1               :                   ...computing       ...written con_0001.nii
+	spm{T} image  1                 :                   ...computing      ...written <a href="matlab:[hReg,xSPM,SPM] = spm_results_ui('Setup',struct('swd','/mnt/beegfs/workspace/2026-0458-MUSLOC/data/proc_elana/derivatives/spm_second_level_newfast/contrast_03_scrambled_vs_noise','Ic',1));TabDat = spm_list('List',xSPM,hReg);;">spmT_0001.nii</a>
+	Saving SPM.mat                  :                     ...writing              ...SPM.mat saved
+Completed                               :          15:55:08 - 07/12/2026
+07-Dec-2026 15:55:08 - Done    'Contrast Manager'
+07-Dec-2026 15:55:08 - Done
+
+SUCCESS: Second-Level NEWFAST für contrast_03_scrambled_vs_noise erfolgreich berechnet.
+
+===================================================
+Starte Second-Level (NEWFAST) für Kontrast 4: contrast_04_music_vs_all
+===================================================
+Item factorial_design: No field(s) named
+gmsca
+glonorm
+Item con: No field(s) named
+deletecons
+
+
+------------------------------------------------------------------------
+07-Dec-2026 15:55:09 - Running job #1
+------------------------------------------------------------------------
+07-Dec-2026 15:55:09 - Running 'Factorial design specification'
+Mapping files                           :                        ...done
+Design configuration                    :                        ...done
+Saving SPM configuration                :               ...SPM.mat saved
+Completed                               :          15:55:12 - 07/12/2026
+07-Dec-2026 15:55:12 - Done    'Factorial design specification'
+07-Dec-2026 15:55:12 - Running 'Model estimation'
+
+SPM25: spm_spm                                     15:55:12 - 07/12/2026
+========================================================================
+Chunk   1/1                             :                  ...processing                       ...done
+Spatial non-sphericity (over scans)     :      ...estimating derivatives ...writing resels/voxel image                       ...done
+Saving SPM.mat                          :                     ...writing                       ...done
+Completed                               :          15:55:15 - 07/12/2026
+Done
+07-Dec-2026 15:55:15 - Done    'Model estimation'
+07-Dec-2026 15:55:15 - Running 'Contrast Manager'
+
+SPM25: spm_contrasts.m                             15:55:15 - 07/12/2026
+========================================================================
+Contrasts folder                        :     ./contrast_04_music_vs_all
+	contrast image  1               :                   ...computing       ...written con_0001.nii
+	spm{T} image  1                 :                   ...computing      ...written <a href="matlab:[hReg,xSPM,SPM] = spm_results_ui('Setup',struct('swd','/mnt/beegfs/workspace/2026-0458-MUSLOC/data/proc_elana/derivatives/spm_second_level_newfast/contrast_04_music_vs_all','Ic',1));TabDat = spm_list('List',xSPM,hReg);;">spmT_0001.nii</a>
+	Saving SPM.mat                  :                     ...writing              ...SPM.mat saved
+Completed                               :          15:55:15 - 07/12/2026
+07-Dec-2026 15:55:15 - Done    'Contrast Manager'
+07-Dec-2026 15:55:15 - Done
+
+SUCCESS: Second-Level NEWFAST für contrast_04_music_vs_all erfolgreich berechnet.
+
+=========================================================================
+ALLE SECOND-LEVEL NEWFAST ANALYSEN BEENDET: 07-Dec-2026 15:55:15
+=========================================================================

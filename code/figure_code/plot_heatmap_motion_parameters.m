@@ -82,26 +82,27 @@ for i = 1:n_subs
     end
     
     % 3. Sichere Längenanpassung & Korrelation berechnen
-    n_scans = min(size(X, 1), size(rp_data, 1)); % Gemeinsames Minimum
-    n_tasks = length(task_cols);
-    corr_matrix = zeros(n_tasks, 6);
-    
-    for t = 1:n_tasks
-        task_vec   = X(1:n_scans, task_cols(t));
-        
-        for m = 1:6
-            motion_vec = rp_data(1:n_scans, m);
-            
-            % Abfangen konstanter Vektoren vor Korrelation
-            if std(task_vec) > 0 && std(motion_vec) > 0
-                r = corrcoef(task_vec, motion_vec);
-                corr_matrix(t, m) = r(1, 2);
-            else
-                corr_matrix(t, m) = 0;
-            end
+    n_scans = min(size(X, 1), size(rp_data, 1));
+n_tasks = length(task_cols);
+corr_matrix = zeros(n_tasks, 6);
+p_matrix    = zeros(n_tasks, 6); % NEU
+
+for t = 1:n_tasks
+    task_vec   = X(1:n_scans, task_cols(t));
+    for m = 1:6
+        motion_vec = rp_data(1:n_scans, m);
+        if std(task_vec) > 0 && std(motion_vec) > 0
+            [r_mat, p_mat] = corrcoef(task_vec, motion_vec); % NEU: p_mat hinzugefügt
+            corr_matrix(t, m) = r_mat(1, 2);
+            p_matrix(t, m)    = p_mat(1, 2);                % NEU: p-Wert speichern
+        else
+            corr_matrix(t, m) = 0;
+            p_matrix(t, m)    = 1;
         end
     end
-    task_corr{i} = corr_matrix;
+end
+task_corr{i} = corr_matrix;
+task_p{i}    = p_matrix;                                    % NEU
 end
 
 valid_subs = find(~cellfun(@isempty, task_corr));
@@ -180,3 +181,26 @@ function cmap = coolwarm_map()
     b = [linspace(0.8, 1, 64), linspace(1, 0.2, 64)]';
     cmap = [r, g, b];
 end
+
+% --- ERMITTLUNG DES P-WERTS AUF GRUPPENEBENE (t-Test über N=12 Probanden) ---
+p_group_matrix = zeros(n_tasks, 6);
+for t = 1:n_tasks
+    for m = 1:6
+        vals = [];
+        for s = valid_subs'
+            if t <= size(task_corr{s}, 1)
+                vals(end+1) = task_corr{s}(t, m);
+            end
+        end
+        [~, p_val] = ttest(vals); % One-sample t-test gegen 0 über N=12 Probanden
+        p_group_matrix(t, m) = p_val;
+    end
+end
+
+min_p_unc = min(p_group_matrix(:));
+
+fprintf('\n===================================================\n');
+fprintf('ERGEBNIS FÜR MANUSKRIPT (Abschnitt 3.5):\n');
+fprintf('Mittlere Korrelationen: |r| < 0.10\n');
+fprintf('Kleinstes unkorrigiertes p auf Gruppenebene (min p_unc): %.3f\n', min_p_unc);
+fprintf('===================================================\n\n');

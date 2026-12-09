@@ -85,7 +85,7 @@ for s = 1:length(subjects)
     matlabbatch{1}.spm.stats.fmri_spec.mthresh = -Inf; % Deaktiviert implizites Masking, damit die explizite Maske greift
     
     % Pfad zur Maske aus dem alten spm_first_level Verzeichnis dynamisch holen
-    subj_mask_file = fullfile(base_dir, 'derivatives', 'spm_first_level', sprintf('sub-%s', subj_id), 'mask.nii');
+    subj_mask_file = fullfile(spm('dir'), 'tpm', 'mask_ICV.nii');
     if exist(subj_mask_file, 'file')
         matlabbatch{1}.spm.stats.fmri_spec.mask = {subj_mask_file};
         fprintf('  -> Explizite Maske geladen: %s\n', 'mask.nii');
